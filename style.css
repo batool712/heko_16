@@ -8,9 +8,24 @@ a{
     text-decoration:none ;
 }
 .container{
-  width: 70%;
+  width: 100%;
+  padding: 0px 50px;
   margin: auto;
+  max-width: 1400px;
 
+}
+.row
+{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+ul {
+    
+    list-style: none;
+  
 }
 
 
@@ -21,14 +36,78 @@ a{
 }
 .header .container ul{
     display:flex;
-    gap: 35px;
+    gap:35px;
     list-style-type: none;
 }
 .header .form{
  
   display: flex;
 }
-.header .form button
+.footer .form
 {
-    background-color: deeppink;
+    margin-top: 20px;
 }
+.form button
+{
+    background-color: rgb(251, 182, 219);
+}
+
+.footer
+{
+    background-color: rgb(231, 240, 241);
+    
+}
+.footer .form
+{display:flex}
+
+
+.footer ul
+{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-shadow: 0cqmax;
+}
+    
+
+.footer .row
+{ 
+  align-items:flex-start;
+  gap:10px;
+  padding:20px;
+  flex-wrap: wrap;
+  
+  
+  
+}
+
+.footer h3{
+    margin-bottom: 30px ;
+
+}
+
+.footer .left_side
+{
+    width:calc((100% - 10px)/2);
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.footer .right_side
+{
+    width:calc((100% - 10px)/2);
+  
+}
+.right_side .row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    gap: 10px;
+}
+@media screen and (min-width: 0) and (max-width: 650px) {
+    .footer .left_side,
+    .footer .right_side {
+        width: 100%;
+    }
+}
+
