@@ -14,6 +14,13 @@ a{
   max-width: 1400px;
 
 }
+.header
+{
+  position: fixed;
+  width:100%;
+  background-color: white;
+  top:0;
+}
 .row
 {
     display: flex;
@@ -42,6 +49,9 @@ ul {
 .header .form{
  
   display: flex;
+}
+main{
+  margin-top: 150px;;
 }
 .footer .form
 {
@@ -156,6 +166,7 @@ margin-top: 20px;;
     align-items: center;
     gap:30px;
     padding-bottom: 30px;
+   
    
 
    
@@ -284,6 +295,7 @@ color: #FB2E86;
   }
 
 }
+
 
 
 
